@@ -11,10 +11,9 @@ Command: pwd
 Output: /Users/apple
 
 ## Task 3: List everything in your home folder, including hidden items
-Command: ls -a
+Command: ls -a ~
 Output: Applications
 Creative Cloud Files
-Creative Cloud Files  blessing.dev99@gmail.com B14B253463F348020A495FC1@AdobeID
 DaVinci Resolve Media
 Desktop
 Documents
