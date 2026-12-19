@@ -12,23 +12,31 @@ Output: /Users/apple
 
 ## Task 3: List everything in your home folder, including hidden items
 Command: ls -a
-Output:  (the output is a lot)
+Output: Applications
+Creative Cloud Files
+Creative Cloud Files  blessing.dev99@gmail.com B14B253463F348020A495FC1@AdobeID
+DaVinci Resolve Media
+Desktop
+Documents
+Downloads
+Library
+
 
 ## Task 4: Create the folder ~/code/bootcamp, then move into it
 Command: mkdir -p code/bootcamp
 cd code/bootcamp
 
-Output: bootcamp apple$
+Output: (nothing)
 
 (Tasks 5 to 12 all happen inside ~/code/bootcamp.)
 
 ## Task 5: Create a file notes.txt containing one line of text
 Command: echo "Hello" > notes.txt
-Output: 
+Output: (nothing)
 
 ## Task 6: Add a second line to notes.txt without deleting the first
 Command: echo "it's saturday" >> notes.txt
-Output: nothing
+Output: (nothing)
 
 ## Task 7: Show the contents of notes.txt
 Command: cat notes.txt
@@ -38,11 +46,11 @@ it's saturday
 ## Task 8: Copy notes.txt to notes-backup.txt, then rename notes-backup.txt to notes-old.txt
 Command: cp notes.txt notes-backup.txt
 mv notes-backup.txt notes-old.txt
-Output:
+Output:(nothing)
 
 ## Task 9: Delete notes-old.txt
 Command: rm notes-old.txt
-Output:
+Output:(nothing)
 
 ## Task 10: Show the permissions of notes.txt, then create a file hello.sh and make it executable
 Command: ls -l notes.txt 
@@ -52,7 +60,7 @@ Output: -rw-r--r--  1 apple  staff  20 Dec 19 11:28 notes.txt
 -rwxr-xr-x  1 apple  staff  0 Dec 19 11:35 hello.sh
 
 ## Task 11: Count how many items are in your home folder, using a pipe
-Command: ls | wc -l
+Command: ls ~ | wc -l
 Output:   26
 
 ## Task 12: Show every line in notes.txt that contains a word you choose
@@ -61,9 +69,10 @@ Output: Hello
 
 ## Task 13: Print HOME and PATH, then create BOOTCAMP_STAGE set to 0 and print it
 Command:echo $HOME
-echo $PATH, BOOTCAMP_STAGE=0,
+echo $PATH
+BOOTCAMP_STAGE=0
 echo $BOOTCAMP_STAGE
-Output:/Users/apple, /Users/apple/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/Library/Apple/usr/bin:/Applications/VMware Fusion.app/Contents/Public, 
+Output:/Users/apple, /Users/apple/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/Library/Apple/usr/bin:/Applications/VMware Fusion.app/Contents/Public
 0
 
 
@@ -85,6 +94,9 @@ Output:[1] 17260, PID TTY           TIME CMD
 [1]+  Terminated: 15          sleep 500
 
 ## Task 15: Create an SSH key, add it to GitHub, confirm GitHub recognises you
-Command:ssh-keygen -t ed25519 -C "macbook bootcamp"
+Command:ls ~/.ssh
+ssh-keygen -t ed25519 -C "macbook bootcamp"
 ssh -T git@github.com
-Output:Hi Irenosen-codes! You've successfully authenticated, but GitHub does not provide shell access.
+Output:ls: /Users/apple/.ssh: No such file or directory
+Generating public/private ed25519 key pair
+Hi Irenosen-codes! You've successfully authenticated, but GitHub does not provide shell access.

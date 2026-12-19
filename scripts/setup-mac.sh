@@ -3,7 +3,7 @@ set -euo pipefail
 
 echo "Bootcamp Setup check"
 
-mkdir -p ~/code
+mkdir -p $HOME/code
 echo "folder ready: $HOME/code"
 
 if command -v git > /dev/null; then
