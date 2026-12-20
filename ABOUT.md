@@ -1,2 +1,4 @@
 # About backend-starter
-Status: learning Git
+Status: learning Git and in progress
+
+
