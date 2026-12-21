@@ -1,0 +1,19 @@
+info:
+  name: Create post
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: https://jsonplaceholder.typicode.com/posts
+  body:
+    type: json
+    data: '{"title": "lade", "body": "my own words", "userId": 1}'
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
