@@ -1,0 +1,35 @@
+{
+  "name": "backend-starter",
+  "version": "1.0.0",
+  "description": "Backend-bootcamp",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "start": "node --env-file=.env src/index.js",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Irenosen-codes/backend-starter.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Irenosen-codes/backend-starter/issues"
+  },
+  "homepage": "https://github.com/Irenosen-codes/backend-starter#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3",
+    "vitest": "^5.1.2"
+  }
+}

@@ -8,10 +8,10 @@ http:
   url: https://api.open-meteo.com/v1/forecast?latitude=9.06&longitude=7.49&current=temperature_2m
   params:
     - name: latitude
-      value: "9.06"
+      value: '9.06'
       type: query
     - name: longitude
-      value: "7.49"
+      value: '7.49'
       type: query
     - name: current
       value: temperature_2m

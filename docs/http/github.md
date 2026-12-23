@@ -1,16 +1,19 @@
 # GitHub users API
 
 ## What it is
+
 The API is to get the user Irenosen-codes, name, id number emails and basically user information that is public.
 
 ## Successful request
 
 ### Command
+
 ```
 curl -v https://api.github.com/users/Irenosen-codes
 ```
 
 ### Request
+
 ```
 GET /users/Irenosen-codes HTTP/2
 Host: api.github.com
@@ -21,7 +24,7 @@ Accept: */*
 ### Response
 
 ```
-HTTP/2 200 
+HTTP/2 200
 date: Mon, 21 Dec 2026 13:42:50 GMT
 content-type: application/json; charset=utf-8
 cache-control: public, max-age=60, s-maxage=60
@@ -50,17 +53,18 @@ x-github-request-id: 7AA6:A75A7:33C8E37:4D6FF50:6B292CD9
 x-github-edge-region: fra
 
 ```
+
 Status line: `HTTP/2 200`
 200, success. The user exist
 
+| Header            | Value                           | What it means                                                                                                                                                                                                    |
+| ----------------- | ------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| content-type      | application/json; charset=utf-8 | the body is JSON text                                                                                                                                                                                            |
+| cache-control     | public, max-age=60, s-maxage=60 | cache is like backup memory, max-age=60 tells anyone who saved a copy of this response that they may reuse that copy for 60 seconds before asking GitHub again. public means any cache is allowed to keep a copy |
+| x-ratelimit-limit | 60                              | number of request i am allowed to send within the hour without logging in                                                                                                                                        |
 
-| Header | Value | What it means |
-|---|---|---|
-| content-type | application/json; charset=utf-8 | the body is JSON text |
-| cache-control | public, max-age=60, s-maxage=60 | cache is like backup memory, max-age=60 tells anyone who saved a copy of this response that they may reuse that copy for 60 seconds before asking GitHub again. public means any cache is allowed to keep a copy|
-| x-ratelimit-limit | 60 | number of request i am allowed to send within the hour without logging in |
+### Body
 
-### Body 
 ```json
 {
   "login": "Irenosen-codes",
@@ -99,19 +103,21 @@ Status line: `HTTP/2 200`
 }
 ```
 
-| Field | What it means |
-|---|---|
-| name | name of user |
+| Field      | What it means            |
+| ---------- | ------------------------ |
+| name       | name of user             |
 | site_admin | is this user site-admin? |
-| id | user's Id|
+| id         | user's Id                |
 
 ## Failing request
 
 ### Command
+
 ```
 curl -i https://api.github.com/users/no-such-user-lade-0000
 ```
 
 ### Response
+
 Status line: `HTTP/2 404 `
 404, not found, client side error. There's no user with that name
