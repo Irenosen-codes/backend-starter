@@ -9,4 +9,3 @@ Examples of commit messages:
 feat: add user login functionality
 fix: correct navigation menu alignment
 docs: update project installation instructions
-
