@@ -1,7 +1,8 @@
 # backend-starter
 
 ![CI](https://github.com/Irenosen-codes/backend-starter/actions/workflows/ci.yml/badge.svg)
-this repo is for backend-starter bootcamp. All practices, drills and projects accross all stages.
+
+This repository documents my backend engineering learning journey through practical exercises, tickets, and projects. It provides a guide to safe and organised development workflows, helping developers avoid common mistakes with Git, environment variables, dependency management, branching, and pull requests.
 
 ## HTTP docs
 
@@ -26,11 +27,11 @@ things you need before cloning
 
 ## Scripts
 
-npm start: starts the program
-npm test: runs the test scripts
-npm run lint: runs eslint
-npm run format: aplly the styles on your files
-npm run format:check: checks prettier formatting
+- npm start: starts the program
+- npm test: runs the test scripts
+- npm run lint: runs eslint
+- npm run format: aplly the styles on your files
+- npm run format:check: checks prettier formatting
 
 ## Project layout
 
