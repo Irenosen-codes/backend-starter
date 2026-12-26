@@ -32,6 +32,7 @@ things you need before cloning
 - npm run lint: runs eslint
 - npm run format: aplly the styles on your files
 - npm run format:check: checks prettier formatting
+- npm run typecheck: checks the types with TypeScript
 
 ## Project layout
 
